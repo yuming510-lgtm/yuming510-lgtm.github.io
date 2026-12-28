@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:"$Sreact.suspense"
+3:I[78297,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0ab8s_.m1peh5.js","/_next/static/chunks/09rce-am2ee_o.js"],"ModeFromQuery"]
+4:I[97367,["/_next/static/chunks/0dbhjjzl8qfwv.js"],"OutletBoundary"]
+0:{"rsc":["$","$1","c",{"children":[["$","$2",null,{"fallback":["$","p",null,{"children":"正在加载画板…"}],"children":["$","$L3",null,{}]}],[["$","script","script-0",{"src":"/_next/static/chunks/0ab8s_.m1peh5.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/09rce-am2ee_o.js","async":true}]],["$","$L4",null,{"children":["$","$2",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"GdzNCDNkoREua0oajPEDC"}
+5:null

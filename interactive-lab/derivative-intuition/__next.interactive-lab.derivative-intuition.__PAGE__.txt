@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[46776,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0n2w8tzp84c3y.js","/_next/static/chunks/109v6raxcgmc7.js","/_next/static/chunks/0csdolr9~vvno.js"],"ExperimentPage"]
+3:I[97367,["/_next/static/chunks/0dbhjjzl8qfwv.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"experimentId":"derivative-intuition"}],[["$","script","script-0",{"src":"/_next/static/chunks/0n2w8tzp84c3y.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/109v6raxcgmc7.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/0csdolr9~vvno.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"GdzNCDNkoREua0oajPEDC"}
+5:null

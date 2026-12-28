@@ -1,0 +1,4 @@
+:HL["/_next/static/chunks/0o2f2fvjpebpd.css","style"]
+:HL["/_next/static/chunks/0gz8_6lhi~zt5.css","style"]
+:HL["/_next/static/chunks/0h~eaftq99nzq.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"junior-math","param":null,"prefetchHints":0,"slots":{"children":{"name":"grade-2","param":null,"prefetchHints":0,"slots":{"children":{"name":"triangle-congruence","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}}}},"staleTime":300,"buildId":"GdzNCDNkoREua0oajPEDC"}
